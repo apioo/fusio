@@ -1,13 +1,16 @@
 
-### 7.2.2
+### 7.3.0
 
 * Improved marketplace action integration
 * Added agent app
 * Removed agent panel from account panel
 * Added form app
+* Improved backend url design
+* Added log message panel
 * Increase captcha difficulty
 * Updated mcp/sdk and symfony/ai
 * Deprecate PHP-Sandbox actions
+* Improved agent introduction and schema
 
 ### 7.2.1 (2025-10-21)
 
