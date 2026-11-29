@@ -1974,16 +1974,16 @@
         },
         {
             "name": "fusio/impl",
-            "version": "v8.9.5",
+            "version": "v8.9.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "ac89d4ce81aa5070d8f660e68f3c620cacc17fe8"
+                "reference": "6a2be1849ee922d0971382ca028a9c9996c30862"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/ac89d4ce81aa5070d8f660e68f3c620cacc17fe8",
-                "reference": "ac89d4ce81aa5070d8f660e68f3c620cacc17fe8",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/6a2be1849ee922d0971382ca028a9c9996c30862",
+                "reference": "6a2be1849ee922d0971382ca028a9c9996c30862",
                 "shasum": ""
             },
             "require": {
@@ -2049,7 +2049,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.9.5"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.9.6"
             },
             "funding": [
                 {
@@ -2065,7 +2065,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-28T23:42:11+00:00"
+            "time": "2026-11-29T21:40:30+00:00"
         },
         {
             "name": "fusio/marketplace",
@@ -3726,16 +3726,16 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.20.0",
+            "version": "1.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "82fe4c73ef3363caed49ff8dd1539ba06044910d"
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/82fe4c73ef3363caed49ff8dd1539ba06044910d",
-                "reference": "82fe4c73ef3363caed49ff8dd1539ba06044910d",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
                 "shasum": ""
             },
             "require": {
@@ -3755,12 +3755,11 @@
             },
             "require-dev": {
                 "composer/composer": "^1.0.2|^2.0",
-                "graham-campbell/phpspec-skip-example-extension": "^5.0",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3",
+                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
                 "sebastian/comparator": "^3.0.5 || ^4.0.8",
-                "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1"
+                "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -3799,9 +3798,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.20.0"
+                "source": "https://github.com/php-http/discovery/tree/1.21.0"
             },
-            "time": "2024-10-02T11:20:13+00:00"
+            "time": "2026-11-29T13:21:59+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
@@ -5900,16 +5899,16 @@
         },
         {
             "name": "psx/schema",
-            "version": "v7.9.0",
+            "version": "v7.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-schema.git",
-                "reference": "f4346d2a638a40a0820b21c28783ebb04cb3aecc"
+                "reference": "3777818aac976bdb4c0641c12afafdbb1a7b076b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-schema/zipball/f4346d2a638a40a0820b21c28783ebb04cb3aecc",
-                "reference": "f4346d2a638a40a0820b21c28783ebb04cb3aecc",
+                "url": "https://api.github.com/repos/apioo/psx-schema/zipball/3777818aac976bdb4c0641c12afafdbb1a7b076b",
+                "reference": "3777818aac976bdb4c0641c12afafdbb1a7b076b",
                 "shasum": ""
             },
             "require": {
@@ -5958,7 +5957,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-schema/issues",
-                "source": "https://github.com/apioo/psx-schema/tree/v7.9.0"
+                "source": "https://github.com/apioo/psx-schema/tree/v7.9.1"
             },
             "funding": [
                 {
@@ -5974,7 +5973,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-08T10:39:34+00:00"
+            "time": "2026-11-29T11:54:36+00:00"
         },
         {
             "name": "psx/sql",
