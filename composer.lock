@@ -1167,24 +1167,24 @@
         },
         {
             "name": "fusio/adapter-http",
-            "version": "v6.2.1",
+            "version": "v6.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-adapter-http.git",
-                "reference": "294d71694d76b189534cf539447f3a2d653da943"
+                "reference": "bc35889e159d378db3a99315f9451d53cb77a9e8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-adapter-http/zipball/294d71694d76b189534cf539447f3a2d653da943",
-                "reference": "294d71694d76b189534cf539447f3a2d653da943",
+                "url": "https://api.github.com/repos/apioo/fusio-adapter-http/zipball/bc35889e159d378db3a99315f9451d53cb77a9e8",
+                "reference": "bc35889e159d378db3a99315f9451d53cb77a9e8",
                 "shasum": ""
             },
             "require": {
                 "fusio/engine": "^6.0",
-                "guzzlehttp/guzzle": "^7.0",
-                "kevinrob/guzzle-cache-middleware": "^6.0",
+                "guzzlehttp/guzzle": "^7.0|^8.0",
+                "kevinrob/guzzle-cache-middleware": "^8.0",
                 "php": ">=8.1",
-                "psx/data": "^7.0",
+                "psx/data": "^7.0|^8.0",
                 "twig/twig": "^3.0"
             },
             "require-dev": {
@@ -1215,7 +1215,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/fusio-adapter-http/issues",
-                "source": "https://github.com/apioo/fusio-adapter-http/tree/v6.2.1"
+                "source": "https://github.com/apioo/fusio-adapter-http/tree/v6.3.0"
             },
             "funding": [
                 {
@@ -1231,7 +1231,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-01-17T09:30:53+00:00"
+            "time": "2026-12-06T18:07:08+00:00"
         },
         {
             "name": "fusio/adapter-php",
@@ -1365,22 +1365,22 @@
         },
         {
             "name": "fusio/adapter-sdkfabric",
-            "version": "v6.3.0",
+            "version": "v6.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-adapter-sdkfabric.git",
-                "reference": "c518c01b3bea18c9f625bc9aca51c6f3e8cce405"
+                "reference": "62b6a7da2fd5dce5c9c7cc64922210be82a89886"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-adapter-sdkfabric/zipball/c518c01b3bea18c9f625bc9aca51c6f3e8cce405",
-                "reference": "c518c01b3bea18c9f625bc9aca51c6f3e8cce405",
+                "url": "https://api.github.com/repos/apioo/fusio-adapter-sdkfabric/zipball/62b6a7da2fd5dce5c9c7cc64922210be82a89886",
+                "reference": "62b6a7da2fd5dce5c9c7cc64922210be82a89886",
                 "shasum": ""
             },
             "require": {
                 "fusio/engine": "^6.0",
                 "php": ">=8.1",
-                "psx/api": "^6.0|^7.0",
+                "psx/api": "^6.0|^7.0|^8.0",
                 "sdkfabric/airtable": "^0.4",
                 "sdkfabric/discord": "^0.2",
                 "sdkfabric/notion": "^0.3",
@@ -1418,7 +1418,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/fusio-adapter-sdkfabric/issues",
-                "source": "https://github.com/apioo/fusio-adapter-sdkfabric/tree/v6.3.0"
+                "source": "https://github.com/apioo/fusio-adapter-sdkfabric/tree/v6.3.1"
             },
             "funding": [
                 {
@@ -1434,7 +1434,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-28T22:58:24+00:00"
+            "time": "2026-12-05T20:29:30+00:00"
         },
         {
             "name": "fusio/adapter-smtp",
@@ -1569,16 +1569,16 @@
         },
         {
             "name": "fusio/adapter-sql",
-            "version": "v6.4.0",
+            "version": "v6.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-adapter-sql.git",
-                "reference": "131f4173b7af4ad79f2fac71b8d348225d4fc666"
+                "reference": "2df7e31670f2122fdc134fefd3e46a8e83b87cac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-adapter-sql/zipball/131f4173b7af4ad79f2fac71b8d348225d4fc666",
-                "reference": "131f4173b7af4ad79f2fac71b8d348225d4fc666",
+                "url": "https://api.github.com/repos/apioo/fusio-adapter-sql/zipball/2df7e31670f2122fdc134fefd3e46a8e83b87cac",
+                "reference": "2df7e31670f2122fdc134fefd3e46a8e83b87cac",
                 "shasum": ""
             },
             "require": {
@@ -1586,7 +1586,7 @@
                 "php": ">=8.1",
                 "psx/nested": "^0.1",
                 "psx/sql": "^3.0|^4.0",
-                "symfony/uid": "^6.0|^7.0",
+                "symfony/uid": "^7.0|^8.0",
                 "typeapi/editor": "^1.0"
             },
             "require-dev": {
@@ -1617,7 +1617,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/fusio-adapter-sql/issues",
-                "source": "https://github.com/apioo/fusio-adapter-sql/tree/v6.4.0"
+                "source": "https://github.com/apioo/fusio-adapter-sql/tree/v6.5.0"
             },
             "funding": [
                 {
@@ -1633,7 +1633,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-10-07T17:11:17+00:00"
+            "time": "2026-12-06T18:11:45+00:00"
         },
         {
             "name": "fusio/adapter-stripe",
@@ -1834,28 +1834,28 @@
         },
         {
             "name": "fusio/cli",
-            "version": "v4.5.1",
+            "version": "v5.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-cli.git",
-                "reference": "7ca4db573390e01f7ff337b3d5782bb9e98915ec"
+                "reference": "4f8c0e047ff51164d9ea0b307a35e98ede6f31b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-cli/zipball/7ca4db573390e01f7ff337b3d5782bb9e98915ec",
-                "reference": "7ca4db573390e01f7ff337b3d5782bb9e98915ec",
+                "url": "https://api.github.com/repos/apioo/fusio-cli/zipball/4f8c0e047ff51164d9ea0b307a35e98ede6f31b2",
+                "reference": "4f8c0e047ff51164d9ea0b307a35e98ede6f31b2",
                 "shasum": ""
             },
             "require": {
-                "fusio/model": "^4.0|^5.0",
+                "fusio/model": "^5.0",
                 "guzzlehttp/guzzle": "^7.0",
                 "php": ">=8.4",
                 "psr/log": "^1.0|^2.0|^3.0",
                 "psx/http": "^4.0",
-                "psx/schema": "^7.0",
-                "symfony/console": "^6.0|^7.0",
-                "symfony/dependency-injection": "^6.0|^7.0",
-                "symfony/yaml": "^6.0|^7.0"
+                "psx/schema": "^8.0",
+                "symfony/console": "^7.0|^8.0",
+                "symfony/dependency-injection": "^7.0|^8.0",
+                "symfony/yaml": "^7.0|^8.0"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.1",
@@ -1882,7 +1882,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-cli/issues",
-                "source": "https://github.com/apioo/fusio-cli/tree/v4.5.1"
+                "source": "https://github.com/apioo/fusio-cli/tree/v5.0.1"
             },
             "funding": [
                 {
@@ -1898,7 +1898,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-10-04T20:46:46+00:00"
+            "time": "2026-12-06T11:05:12+00:00"
         },
         {
             "name": "fusio/engine",
@@ -1974,16 +1974,16 @@
         },
         {
             "name": "fusio/impl",
-            "version": "v8.9.6",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "6a2be1849ee922d0971382ca028a9c9996c30862"
+                "reference": "90071c35f7fde2fc3483aadc07c823a9613ffa7d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/6a2be1849ee922d0971382ca028a9c9996c30862",
-                "reference": "6a2be1849ee922d0971382ca028a9c9996c30862",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/90071c35f7fde2fc3483aadc07c823a9613ffa7d",
+                "reference": "90071c35f7fde2fc3483aadc07c823a9613ffa7d",
                 "shasum": ""
             },
             "require": {
@@ -2006,7 +2006,7 @@
                 "fusio/adapter-stripe": "^6.0",
                 "fusio/adapter-util": "^6.0",
                 "fusio/adapter-worker": "^6.0",
-                "fusio/cli": "^4.0",
+                "fusio/cli": "^5.0",
                 "fusio/engine": "^6.0",
                 "fusio/marketplace": "^0.2",
                 "fusio/model": "^5.0",
@@ -2017,10 +2017,11 @@
                 "psx/cloudevents": "^1.0",
                 "psx/framework": "^8.0",
                 "psx/openssl": "^2.0",
-                "symfony/doctrine-messenger": "^6.0|^7.0",
-                "symfony/filesystem": "^6.0|^7.0",
-                "symfony/mailer": "^6.0|^7.0",
-                "symfony/uid": "^6.0|^7.0",
+                "symfony/doctrine-messenger": "^7.0|^8.0",
+                "symfony/filesystem": "^7.0|^8.0",
+                "symfony/mailer": "^7.0|^8.0",
+                "symfony/uid": "^7.0|^8.0",
+                "typeapi/editor": "^1.3",
                 "webonyx/graphql-php": "^15.24"
             },
             "require-dev": {
@@ -2049,7 +2050,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.9.6"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -2065,7 +2066,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-29T21:40:30+00:00"
+            "time": "2026-12-06T23:03:18+00:00"
         },
         {
             "name": "fusio/marketplace",
@@ -2110,16 +2111,16 @@
         },
         {
             "name": "fusio/model",
-            "version": "v5.1.1",
+            "version": "v5.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-model.git",
-                "reference": "dd44d3dcf487bb304e398f7a9744d299a82a08d8"
+                "reference": "8fc81501c80b5aba6c11640aa7775bdabbcac371"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-model/zipball/dd44d3dcf487bb304e398f7a9744d299a82a08d8",
-                "reference": "dd44d3dcf487bb304e398f7a9744d299a82a08d8",
+                "url": "https://api.github.com/repos/apioo/fusio-model/zipball/8fc81501c80b5aba6c11640aa7775bdabbcac371",
+                "reference": "8fc81501c80b5aba6c11640aa7775bdabbcac371",
                 "shasum": ""
             },
             "require": {
@@ -2151,7 +2152,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-model/issues",
-                "source": "https://github.com/apioo/fusio-model/tree/v5.1.1"
+                "source": "https://github.com/apioo/fusio-model/tree/v5.1.2"
             },
             "funding": [
                 {
@@ -2167,7 +2168,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-26T19:21:59+00:00"
+            "time": "2026-12-05T18:32:35+00:00"
         },
         {
             "name": "fusio/sdk",
@@ -2276,16 +2277,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -2384,7 +2385,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -2400,7 +2401,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00"
+            "time": "2026-12-01T23:28:22+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2488,16 +2489,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.6",
+            "version": "2.13.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
-                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/efbd6638fa19e42cefbe89ed4f3467ed473991bb",
+                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb",
                 "shasum": ""
             },
             "require": {
@@ -2587,7 +2588,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.6"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.7"
             },
             "funding": [
                 {
@@ -2603,7 +2604,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T23:48:40+00:00"
+            "time": "2026-12-06T00:13:21+00:00"
         },
         {
             "name": "hollodotme/fast-cgi-client",
@@ -2663,37 +2664,37 @@
         },
         {
             "name": "kevinrob/guzzle-cache-middleware",
-            "version": "6.0.0",
+            "version": "8.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Kevinrob/guzzle-cache-middleware.git",
-                "reference": "61305ed694e763e887a04f61e71e2292bb4fbad1"
+                "reference": "9c05662892a53f646f4cc50e6dbe28730ff32b5c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Kevinrob/guzzle-cache-middleware/zipball/61305ed694e763e887a04f61e71e2292bb4fbad1",
-                "reference": "61305ed694e763e887a04f61e71e2292bb4fbad1",
+                "url": "https://api.github.com/repos/Kevinrob/guzzle-cache-middleware/zipball/9c05662892a53f646f4cc50e6dbe28730ff32b5c",
+                "reference": "9c05662892a53f646f4cc50e6dbe28730ff32b5c",
                 "shasum": ""
             },
             "require": {
-                "guzzlehttp/guzzle": "^7.9.2",
-                "guzzlehttp/promises": "^2.0.3",
-                "guzzlehttp/psr7": "^2.7.0",
-                "php": ">=8.1"
+                "guzzlehttp/guzzle": "^7.9.2 || ^8.0",
+                "guzzlehttp/promises": "^2.0.3 || ^3.0",
+                "guzzlehttp/psr7": "^2.7.0 || ^3.0",
+                "php": ">=8.2",
+                "psr/clock": "^1.0 || ^2.0 || ^3.0"
             },
             "require-dev": {
-                "cache/array-adapter": "^0.4 || ^0.5 || ^1.0",
-                "cache/simple-cache-bridge": "^0.1 || ^1.0",
-                "doctrine/cache": "^1.10",
-                "illuminate/cache": "^5.0",
-                "league/flysystem": "^2.5",
+                "cache/array-adapter": "^1.0",
+                "cache/simple-cache-bridge": "^1.1",
+                "illuminate/cache": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+                "league/flysystem": "^3.16",
                 "phpunit/phpunit": "^9.6.21",
-                "psr/cache": "^1.0",
-                "symfony/cache": "^4.4 || ^5.0",
+                "psr/cache": "^1.0 || ^2.0 || ^3.0",
+                "symfony/cache": "^6.4 || ^7.0 || ^8.0",
+                "symfony/clock": "^6.4 || ^7.0 || ^8.0",
                 "symfony/phpunit-bridge": "^7.1.4"
             },
             "suggest": {
-                "doctrine/cache": "This library has a lot of ready-to-use cache storage (to be used with Kevinrob\\GuzzleCache\\Storage\\DoctrineCacheStorage). Use only versions >=1.4.0 < 2.0.0",
                 "guzzlehttp/guzzle": "For using this library. It was created for Guzzle6 (but you can use it with any PSR-7 HTTP client).",
                 "laravel/framework": "To be used with Kevinrob\\GuzzleCache\\Storage\\LaravelCacheStorage",
                 "league/flysystem": "To be used with Kevinrob\\GuzzleCache\\Storage\\FlysystemStorage",
@@ -2725,7 +2726,6 @@
                 "Guzzle",
                 "cache",
                 "cache-control",
-                "doctrine",
                 "expiration",
                 "guzzle6",
                 "handler",
@@ -2742,9 +2742,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Kevinrob/guzzle-cache-middleware/issues",
-                "source": "https://github.com/Kevinrob/guzzle-cache-middleware/tree/6.0.0"
+                "source": "https://github.com/Kevinrob/guzzle-cache-middleware/tree/8.0.0"
             },
-            "time": "2024-10-17T09:11:54+00:00"
+            "time": "2026-07-29T13:17:39+00:00"
         },
         {
             "name": "league/flysystem",
@@ -3645,23 +3645,23 @@
         },
         {
             "name": "php-amqplib/php-amqplib",
-            "version": "v3.7.5",
+            "version": "v3.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-amqplib/php-amqplib.git",
-                "reference": "96da6d97b5a2da782be3234631ef64ac2c912298"
+                "reference": "70f4a1b9f79bdbf7fd26aad055e3326917877b1f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-amqplib/php-amqplib/zipball/96da6d97b5a2da782be3234631ef64ac2c912298",
-                "reference": "96da6d97b5a2da782be3234631ef64ac2c912298",
+                "url": "https://api.github.com/repos/php-amqplib/php-amqplib/zipball/70f4a1b9f79bdbf7fd26aad055e3326917877b1f",
+                "reference": "70f4a1b9f79bdbf7fd26aad055e3326917877b1f",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
                 "ext-sockets": "*",
-                "php": "^7.2||^8.0",
-                "phpseclib/phpseclib": "^2.0|^3.0|^4.0.1"
+                "php": "^8.0",
+                "phpseclib/phpseclib": "^3.0|^4.0.1"
             },
             "conflict": {
                 "php": "7.4.0 - 7.4.1"
@@ -3671,8 +3671,8 @@
             },
             "require-dev": {
                 "ext-curl": "*",
-                "nategood/httpful": "^0.2.20",
-                "phpunit/phpunit": "^7.5|^9.5",
+                "guzzlehttp/guzzle": "^7.0",
+                "phpunit/phpunit": "^9.5|^10",
                 "squizlabs/php_codesniffer": "^3.6"
             },
             "type": "library",
@@ -3720,9 +3720,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-amqplib/php-amqplib/issues",
-                "source": "https://github.com/php-amqplib/php-amqplib/tree/v3.7.5"
+                "source": "https://github.com/php-amqplib/php-amqplib/tree/v3.8.0"
             },
-            "time": "2026-09-28T19:08:43+00:00"
+            "time": "2026-12-02T20:54:16+00:00"
         },
         {
             "name": "php-http/discovery",
@@ -4100,16 +4100,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.5.1",
+            "version": "2.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1bc0488cf416c438c4b2194bebf57840f16c1eb6",
+                "reference": "1bc0488cf416c438c4b2194bebf57840f16c1eb6",
                 "shasum": ""
             },
             "require": {
@@ -4141,9 +4141,9 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.1"
             },
-            "time": "2026-11-28T13:46:42+00:00"
+            "time": "2026-12-03T16:54:54+00:00"
         },
         {
             "name": "predis/predis",
@@ -4784,16 +4784,16 @@
         },
         {
             "name": "psx/api",
-            "version": "v7.8.1",
+            "version": "v8.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-api.git",
-                "reference": "43f21d9ac3d6373918f35d57f3f5329153416d66"
+                "reference": "e6429a1fad46ea93eb258362a4c30a8a4e2acb79"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-api/zipball/43f21d9ac3d6373918f35d57f3f5329153416d66",
-                "reference": "43f21d9ac3d6373918f35d57f3f5329153416d66",
+                "url": "https://api.github.com/repos/apioo/psx-api/zipball/e6429a1fad46ea93eb258362a4c30a8a4e2acb79",
+                "reference": "e6429a1fad46ea93eb258362a4c30a8a4e2acb79",
                 "shasum": ""
             },
             "require": {
@@ -4801,7 +4801,7 @@
                 "psx/json": "^3.0",
                 "psx/openapi": "^1.0",
                 "psx/openrpc": "^0.1",
-                "psx/schema": "^7.0",
+                "psx/schema": "^8.0",
                 "symfony/cache": "^7.0|^8.0",
                 "symfony/console": "^7.0|^8.0",
                 "symfony/property-access": "^7.0|^8.0",
@@ -4811,7 +4811,7 @@
             "require-dev": {
                 "phpstan/phpstan": "^2.1",
                 "phpunit/phpunit": "^12.0",
-                "psx/data": "^7.0"
+                "psx/data": "^8.0"
             },
             "type": "library",
             "autoload": {
@@ -4842,7 +4842,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-api/issues",
-                "source": "https://github.com/apioo/psx-api/tree/v7.8.1"
+                "source": "https://github.com/apioo/psx-api/tree/v8.0.0"
             },
             "funding": [
                 {
@@ -4858,7 +4858,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-11T21:55:51+00:00"
+            "time": "2026-12-05T20:09:03+00:00"
         },
         {
             "name": "psx/cloudevents",
@@ -4928,16 +4928,16 @@
         },
         {
             "name": "psx/data",
-            "version": "v7.1.2",
+            "version": "v8.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-data.git",
-                "reference": "b6e71b6febc8ea492fa817c7b0230df0357f6d40"
+                "reference": "1bd07e044aa64c3d810a25f6420dd3e81fb3a9c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-data/zipball/b6e71b6febc8ea492fa817c7b0230df0357f6d40",
-                "reference": "b6e71b6febc8ea492fa817c7b0230df0357f6d40",
+                "url": "https://api.github.com/repos/apioo/psx-data/zipball/1bd07e044aa64c3d810a25f6420dd3e81fb3a9c9",
+                "reference": "1bd07e044aa64c3d810a25f6420dd3e81fb3a9c9",
                 "shasum": ""
             },
             "require": {
@@ -4948,7 +4948,7 @@
                 "psx/json": "^3.0",
                 "psx/model": "^5.0",
                 "psx/record": "^3.0",
-                "psx/schema": "^7.0",
+                "psx/schema": "^8.0",
                 "psx/validate": "^2.0"
             },
             "require-dev": {
@@ -4983,7 +4983,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-data/issues",
-                "source": "https://github.com/apioo/psx-data/tree/v7.1.2"
+                "source": "https://github.com/apioo/psx-data/tree/v8.0.0"
             },
             "funding": [
                 {
@@ -4999,7 +4999,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-09-03T20:35:46+00:00"
+            "time": "2026-12-05T20:04:19+00:00"
         },
         {
             "name": "psx/datetime",
@@ -5136,16 +5136,16 @@
         },
         {
             "name": "psx/framework",
-            "version": "v8.2.0",
+            "version": "v8.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-framework.git",
-                "reference": "e0852a1bdb89f4b0cffe58e3154d0b0237309750"
+                "reference": "7ae755dfb60ab89b9766f70bcc06bfcd2016c726"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-framework/zipball/e0852a1bdb89f4b0cffe58e3154d0b0237309750",
-                "reference": "e0852a1bdb89f4b0cffe58e3154d0b0237309750",
+                "url": "https://api.github.com/repos/apioo/psx-framework/zipball/7ae755dfb60ab89b9766f70bcc06bfcd2016c726",
+                "reference": "7ae755dfb60ab89b9766f70bcc06bfcd2016c726",
                 "shasum": ""
             },
             "require": {
@@ -5155,13 +5155,13 @@
                 "psr/cache": "^1.0|^2.0|^3.0",
                 "psr/container": "^1.0|^2.0",
                 "psr/log": "^1.0|^2.0|^3.0",
-                "psx/api": "^7.0",
-                "psx/data": "^7.0",
+                "psx/api": "^8.0",
+                "psx/data": "^8.0",
                 "psx/engine": "^2.0",
                 "psx/http": "^4.0",
                 "psx/json": "^3.0",
                 "psx/oauth2": "^4.0",
-                "psx/schema": "^7.0",
+                "psx/schema": "^8.0",
                 "psx/sql": "^4.0",
                 "psx/uri": "^3.0",
                 "psx/validate": "^2.0",
@@ -5211,7 +5211,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-framework/issues",
-                "source": "https://github.com/apioo/psx-framework/tree/v8.2.0"
+                "source": "https://github.com/apioo/psx-framework/tree/v8.3.0"
             },
             "funding": [
                 {
@@ -5227,20 +5227,20 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-08T10:34:03+00:00"
+            "time": "2026-12-05T20:11:54+00:00"
         },
         {
             "name": "psx/http",
-            "version": "v4.2.5",
+            "version": "v4.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-http.git",
-                "reference": "2ade98ba94071e3144ce14c48048a137683230d9"
+                "reference": "47b9efe0393067a6e6bc535f0b3be2cf80d866f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-http/zipball/2ade98ba94071e3144ce14c48048a137683230d9",
-                "reference": "2ade98ba94071e3144ce14c48048a137683230d9",
+                "url": "https://api.github.com/repos/apioo/psx-http/zipball/47b9efe0393067a6e6bc535f0b3be2cf80d866f2",
+                "reference": "47b9efe0393067a6e6bc535f0b3be2cf80d866f2",
                 "shasum": ""
             },
             "require": {
@@ -5279,7 +5279,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-http/issues",
-                "source": "https://github.com/apioo/psx-http/tree/v4.2.5"
+                "source": "https://github.com/apioo/psx-http/tree/v4.2.6"
             },
             "funding": [
                 {
@@ -5295,7 +5295,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-04-30T19:15:08+00:00"
+            "time": "2026-12-05T19:56:42+00:00"
         },
         {
             "name": "psx/json",
@@ -5899,16 +5899,16 @@
         },
         {
             "name": "psx/schema",
-            "version": "v7.9.1",
+            "version": "v8.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/psx-schema.git",
-                "reference": "3777818aac976bdb4c0641c12afafdbb1a7b076b"
+                "reference": "a0da3970cb5bb61bfb5ae68a42d21d132144dc2a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/psx-schema/zipball/3777818aac976bdb4c0641c12afafdbb1a7b076b",
-                "reference": "3777818aac976bdb4c0641c12afafdbb1a7b076b",
+                "url": "https://api.github.com/repos/apioo/psx-schema/zipball/a0da3970cb5bb61bfb5ae68a42d21d132144dc2a",
+                "reference": "a0da3970cb5bb61bfb5ae68a42d21d132144dc2a",
                 "shasum": ""
             },
             "require": {
@@ -5928,7 +5928,7 @@
             "require-dev": {
                 "phpstan/phpstan": "^2.1",
                 "phpunit/phpunit": "^12.0",
-                "symfony/yaml": "^7.0"
+                "symfony/yaml": "^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -5957,7 +5957,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/psx-schema/issues",
-                "source": "https://github.com/apioo/psx-schema/tree/v7.9.1"
+                "source": "https://github.com/apioo/psx-schema/tree/v8.0.1"
             },
             "funding": [
                 {
@@ -5973,7 +5973,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-29T11:54:36+00:00"
+            "time": "2026-12-06T19:31:22+00:00"
         },
         {
             "name": "psx/sql",
@@ -6654,16 +6654,16 @@
         },
         {
             "name": "sdkfabric/twilio",
-            "version": "v0.1.0",
+            "version": "v0.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sdk-fabric/twilio-php.git",
-                "reference": "534498d616e4c50aa7ee1b53987bdc525b589117"
+                "reference": "dab6b97825b1c28c81b66c416e66a6dfaa245e8e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sdk-fabric/twilio-php/zipball/534498d616e4c50aa7ee1b53987bdc525b589117",
-                "reference": "534498d616e4c50aa7ee1b53987bdc525b589117",
+                "url": "https://api.github.com/repos/sdk-fabric/twilio-php/zipball/dab6b97825b1c28c81b66c416e66a6dfaa245e8e",
+                "reference": "dab6b97825b1c28c81b66c416e66a6dfaa245e8e",
                 "shasum": ""
             },
             "require": {
@@ -6691,7 +6691,7 @@
             "homepage": "https://sdk-fabric.org",
             "support": {
                 "issues": "https://github.com/sdk-fabric/twilio-php/issues",
-                "source": "https://github.com/sdk-fabric/twilio-php/tree/v0.1.0"
+                "source": "https://github.com/sdk-fabric/twilio-php/tree/v0.1.1"
             },
             "funding": [
                 {
@@ -6699,7 +6699,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-18T19:51:03+00:00"
+            "time": "2026-11-29T19:35:08+00:00"
         },
         {
             "name": "sdkfabric/twitter",
@@ -6747,16 +6747,16 @@
         },
         {
             "name": "sdkgen/client",
-            "version": "v2.0.3",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/sdkgen-php.git",
-                "reference": "0bb52c07d0c9ce212ef117c0378c7b48517907cf"
+                "reference": "51ef290413689c6ae126b705315ba7925fbd40ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/sdkgen-php/zipball/0bb52c07d0c9ce212ef117c0378c7b48517907cf",
-                "reference": "0bb52c07d0c9ce212ef117c0378c7b48517907cf",
+                "url": "https://api.github.com/repos/apioo/sdkgen-php/zipball/51ef290413689c6ae126b705315ba7925fbd40ee",
+                "reference": "51ef290413689c6ae126b705315ba7925fbd40ee",
                 "shasum": ""
             },
             "require": {
@@ -6765,11 +6765,11 @@
                 "psr/simple-cache": "^3.0",
                 "psx/json": "^3.0",
                 "psx/record": "^3.0",
-                "psx/schema": "^7.0"
+                "psx/schema": "^7.0|^8.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^9.0",
-                "vimeo/psalm": "^5.0"
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.0"
             },
             "type": "library",
             "autoload": {
@@ -6798,7 +6798,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/sdkgen-php/issues",
-                "source": "https://github.com/apioo/sdkgen-php/tree/v2.0.3"
+                "source": "https://github.com/apioo/sdkgen-php/tree/v2.1.0"
             },
             "funding": [
                 {
@@ -6814,7 +6814,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2025-02-23T07:42:02+00:00"
+            "time": "2026-12-05T20:25:02+00:00"
         },
         {
             "name": "stripe/stripe-php",
@@ -8613,25 +8613,25 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.25",
+            "version": "v8.0.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d"
+                "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/c6adf2262feb9e08ba64632d2703987c24555e0d",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/3d190c51f717870eed9aa5e9c7cb927ffc911d05",
+                "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
+                "php": ">=8.4",
                 "symfony/polyfill-ctype": "~1.8",
                 "symfony/polyfill-mbstring": "~1.8"
             },
             "require-dev": {
-                "symfony/process": "^6.4|^7.0|^8.0"
+                "symfony/process": "^7.4|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -8659,7 +8659,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.25"
+                "source": "https://github.com/symfony/filesystem/tree/v8.0.15"
             },
             "funding": [
                 {
@@ -8679,7 +8679,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T10:49:08+00:00"
+            "time": "2026-07-22T15:20:43+00:00"
         },
         {
             "name": "symfony/finder",
@@ -9670,16 +9670,16 @@
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -9728,7 +9728,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -9748,7 +9748,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-15T09:18:53+00:00"
+            "time": "2026-12-05T12:29:26+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -9924,16 +9924,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -9985,7 +9985,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -10005,7 +10005,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -10173,16 +10173,16 @@
         },
         {
             "name": "symfony/polyfill-php83",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php83.git",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce",
+                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
                 "shasum": ""
             },
             "require": {
@@ -10229,7 +10229,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php83/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php83/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -10249,7 +10249,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php85",
@@ -11225,24 +11225,24 @@
         },
         {
             "name": "symfony/uid",
-            "version": "v7.4.21",
+            "version": "v8.0.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/uid.git",
-                "reference": "3e706a245b5343ea93be9cafe84525bfb54e60fc"
+                "reference": "4d9d6510bbe88ebb4608b7200d18606cdf80825c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/uid/zipball/3e706a245b5343ea93be9cafe84525bfb54e60fc",
-                "reference": "3e706a245b5343ea93be9cafe84525bfb54e60fc",
+                "url": "https://api.github.com/repos/symfony/uid/zipball/4d9d6510bbe88ebb4608b7200d18606cdf80825c",
+                "reference": "4d9d6510bbe88ebb4608b7200d18606cdf80825c",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
+                "php": ">=8.4",
                 "symfony/polyfill-uuid": "^1.15"
             },
             "require-dev": {
-                "symfony/console": "^6.4|^7.0|^8.0"
+                "symfony/console": "^7.4|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -11279,7 +11279,7 @@
                 "uuid"
             ],
             "support": {
-                "source": "https://github.com/symfony/uid/tree/v7.4.21"
+                "source": "https://github.com/symfony/uid/tree/v8.0.9"
             },
             "funding": [
                 {
@@ -11299,7 +11299,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-12T14:31:36+00:00"
+            "time": "2026-04-30T16:10:06+00:00"
         },
         {
             "name": "symfony/var-dumper",
@@ -11626,29 +11626,29 @@
         },
         {
             "name": "typeapi/editor",
-            "version": "v1.2.0",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/typeapi-editor.git",
-                "reference": "7fd48abe90598b1e8056594ec9ce737919d02f47"
+                "reference": "89361e3a3c0e98b977762b10b9a39b2d3c67f5ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/typeapi-editor/zipball/7fd48abe90598b1e8056594ec9ce737919d02f47",
-                "reference": "7fd48abe90598b1e8056594ec9ce737919d02f47",
+                "url": "https://api.github.com/repos/apioo/typeapi-editor/zipball/89361e3a3c0e98b977762b10b9a39b2d3c67f5ee",
+                "reference": "89361e3a3c0e98b977762b10b9a39b2d3c67f5ee",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4",
-                "psx/api": "^7.0",
-                "psx/schema": "^7.0",
+                "psx/api": "^7.0|^8.0",
+                "psx/schema": "^7.0|^8.0",
                 "typeapi/model": "^0.1"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.1",
                 "phpunit/phpunit": "^12.0",
                 "rector/rector": "^2.4",
-                "symfony/yaml": "^6.0|^7.0"
+                "symfony/yaml": "^6.0|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -11674,7 +11674,7 @@
             ],
             "support": {
                 "issues": "https://github.com/apioo/typeapi-editor/issues",
-                "source": "https://github.com/apioo/typeapi-editor/tree/v1.2.0"
+                "source": "https://github.com/apioo/typeapi-editor/tree/v1.3.0"
             },
             "funding": [
                 {
@@ -11690,7 +11690,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-07-30T08:21:03+00:00"
+            "time": "2026-12-05T20:40:28+00:00"
         },
         {
             "name": "typeapi/model",
@@ -11753,23 +11753,20 @@
         },
         {
             "name": "typeschema/model",
-            "version": "v0.1.3",
+            "version": "v0.1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/typeschema-model-php.git",
-                "reference": "33e8ab13f7ea74e7253d79380cd66f246a074ba6"
+                "reference": "2374a67f174d05f7e2321315891ba2fd1ccc739e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/typeschema-model-php/zipball/33e8ab13f7ea74e7253d79380cd66f246a074ba6",
-                "reference": "33e8ab13f7ea74e7253d79380cd66f246a074ba6",
+                "url": "https://api.github.com/repos/apioo/typeschema-model-php/zipball/2374a67f174d05f7e2321315891ba2fd1ccc739e",
+                "reference": "2374a67f174d05f7e2321315891ba2fd1ccc739e",
                 "shasum": ""
             },
             "require": {
-                "psx/schema": "^7.0"
-            },
-            "require-dev": {
-                "vimeo/psalm": "^5.0"
+                "psx/schema": "^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -11792,7 +11789,7 @@
             "homepage": "https://typeapi.org/",
             "support": {
                 "issues": "https://github.com/apioo/typeschema-model-php/issues",
-                "source": "https://github.com/apioo/typeschema-model-php/tree/v0.1.3"
+                "source": "https://github.com/apioo/typeschema-model-php/tree/v0.1.4"
             },
             "funding": [
                 {
@@ -11808,7 +11805,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-10-03T14:14:51+00:00"
+            "time": "2026-12-06T17:44:21+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -11878,16 +11875,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.39.0",
+            "version": "v15.52.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "efa6b239d48f9ebe37ac0407d04a091b3685a869"
+                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/efa6b239d48f9ebe37ac0407d04a091b3685a869",
-                "reference": "efa6b239d48f9ebe37ac0407d04a091b3685a869",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c173db0f9d454b43c400dd82de0f52b285ff8915",
+                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915",
                 "shasum": ""
             },
             "require": {
@@ -11900,19 +11897,17 @@
                 "amphp/http-server": "^2.1 || ^3",
                 "dms/phpunit-arraysubset-asserts": "dev-master",
                 "ergebnis/composer-normalize": "^2.28",
-                "friendsofphp/php-cs-fixer": "3.95.27",
-                "mll-lab/php-cs-fixer-config": "5.13.0",
                 "nyholm/psr7": "^1.5",
-                "phpbench/phpbench": "^1.2",
                 "phpstan/extension-installer": "^1.1",
-                "phpstan/phpstan": "2.2.17",
-                "phpstan/phpstan-phpunit": "2.0.21",
-                "phpstan/phpstan-strict-rules": "2.0.12",
+                "phpstan/phpstan": "2.3.7",
+                "phpstan/phpstan-phpunit": "2.1.5",
+                "phpstan/phpstan-strict-rules": "2.1.2",
                 "phpunit/phpunit": "^9.5 || ^10.5.21 || ^11",
                 "psr/http-message": "^1 || ^2",
                 "react/http": "^1.6",
                 "react/promise": "^2.0 || ^3.0",
-                "rector/rector": "^2.0",
+                "rector/rector": "^2.9",
+                "symfony/polyfill-php80": "^1.23",
                 "symfony/polyfill-php81": "^1.23",
                 "symfony/var-exporter": "^5 || ^6 || ^7 || ^8",
                 "thecodingmachine/safe": "^1.3 || ^2 || ^3",
@@ -11942,7 +11937,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.39.0"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.52.1"
             },
             "funding": [
                 {
@@ -11954,7 +11949,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-10-25T16:45:38+00:00"
+            "time": "2026-12-04T13:47:02+00:00"
         }
     ],
     "packages-dev": [],
