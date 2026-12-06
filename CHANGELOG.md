@@ -11,6 +11,8 @@
 * Updated mcp/sdk and symfony/ai
 * Deprecate PHP-Sandbox actions
 * Improved agent introduction and schema
+* Fixed various mcp schema issues
+* Improved webhook security check
 
 ### 7.2.1 (2025-10-21)
 
