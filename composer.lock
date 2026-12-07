@@ -1974,16 +1974,16 @@
         },
         {
             "name": "fusio/impl",
-            "version": "v8.10.2",
+            "version": "v8.10.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "c620573f0ed1b9d342eb2e9a6b53d5c6f6d8e3ac"
+                "reference": "5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/c620573f0ed1b9d342eb2e9a6b53d5c6f6d8e3ac",
-                "reference": "c620573f0ed1b9d342eb2e9a6b53d5c6f6d8e3ac",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d",
+                "reference": "5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d",
                 "shasum": ""
             },
             "require": {
@@ -2050,7 +2050,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.2"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.3"
             },
             "funding": [
                 {
@@ -2066,7 +2066,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-07T21:07:02+00:00"
+            "time": "2026-12-07T21:46:53+00:00"
         },
         {
             "name": "fusio/marketplace",
