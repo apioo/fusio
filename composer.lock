@@ -1974,16 +1974,16 @@
         },
         {
             "name": "fusio/impl",
-            "version": "v8.10.0",
+            "version": "v8.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "90071c35f7fde2fc3483aadc07c823a9613ffa7d"
+                "reference": "13e0bdfa0bd118232206de40624be1e413132f55"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/90071c35f7fde2fc3483aadc07c823a9613ffa7d",
-                "reference": "90071c35f7fde2fc3483aadc07c823a9613ffa7d",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/13e0bdfa0bd118232206de40624be1e413132f55",
+                "reference": "13e0bdfa0bd118232206de40624be1e413132f55",
                 "shasum": ""
             },
             "require": {
@@ -2050,7 +2050,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.0"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.1"
             },
             "funding": [
                 {
@@ -2066,7 +2066,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-06T23:03:18+00:00"
+            "time": "2026-12-06T23:30:08+00:00"
         },
         {
             "name": "fusio/marketplace",
@@ -2277,22 +2277,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.2",
+            "version": "7.17.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
-                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
+                "reference": "12219cc5a3dbfa40f1795d1aefc8a610c2be2dc3",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^2.6.2",
-                "guzzlehttp/psr7": "^2.13.6",
+                "guzzlehttp/psr7": "^2.13.7",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -2385,7 +2385,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.4"
             },
             "funding": [
                 {
@@ -2401,7 +2401,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T23:28:22+00:00"
+            "time": "2026-12-07T03:06:33+00:00"
         },
         {
             "name": "guzzlehttp/promises",
