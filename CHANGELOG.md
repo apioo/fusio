@@ -13,6 +13,7 @@
 * Improved agent introduction and schema
 * Fixed various mcp schema issues
 * Improved webhook security check
+* Add cli snapshot command
 
 ### 7.2.1 (2025-10-21)
 
