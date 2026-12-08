@@ -630,16 +630,16 @@
         },
         {
             "name": "firebase/php-jwt",
-            "version": "v7.2.2",
+            "version": "v7.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/php-jwt.git",
-                "reference": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
+                "reference": "ecdd27ef66427d8c2e9f143d034a0cb8618e4612"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/99efeb17d6def8c0295777f2d45b07ff4fdb4e40",
-                "reference": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40",
+                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/ecdd27ef66427d8c2e9f143d034a0cb8618e4612",
+                "reference": "ecdd27ef66427d8c2e9f143d034a0cb8618e4612",
                 "shasum": ""
             },
             "require": {
@@ -698,9 +698,9 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/php-jwt/issues",
-                "source": "https://github.com/googleapis/php-jwt/tree/v7.2.2"
+                "source": "https://github.com/googleapis/php-jwt/tree/v7.2.3"
             },
-            "time": "2026-11-17T00:25:19+00:00"
+            "time": "2026-12-07T23:48:04+00:00"
         },
         {
             "name": "fusio/adapter-ai",
@@ -1974,16 +1974,16 @@
         },
         {
             "name": "fusio/impl",
-            "version": "v8.10.3",
+            "version": "v8.10.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d"
+                "reference": "3fb814f38f69369463a9b532c0c8f689c1eecd36"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d",
-                "reference": "5bb7bc32e4ac0e1b2088b3ed3973371d416c6d3d",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/3fb814f38f69369463a9b532c0c8f689c1eecd36",
+                "reference": "3fb814f38f69369463a9b532c0c8f689c1eecd36",
                 "shasum": ""
             },
             "require": {
@@ -2050,7 +2050,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.3"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.4"
             },
             "funding": [
                 {
@@ -2066,7 +2066,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-07T21:46:53+00:00"
+            "time": "2026-12-08T21:11:57+00:00"
         },
         {
             "name": "fusio/marketplace",
@@ -11875,16 +11875,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.52.1",
+            "version": "v15.52.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915"
+                "reference": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c173db0f9d454b43c400dd82de0f52b285ff8915",
-                "reference": "c173db0f9d454b43c400dd82de0f52b285ff8915",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/d34974c6b35d9dd8117866ff6f25cafae9c6fdcf",
+                "reference": "d34974c6b35d9dd8117866ff6f25cafae9c6fdcf",
                 "shasum": ""
             },
             "require": {
@@ -11937,7 +11937,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.52.1"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.52.5"
             },
             "funding": [
                 {
@@ -11949,7 +11949,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-04T13:47:02+00:00"
+            "time": "2026-12-08T15:48:48+00:00"
         }
     ],
     "packages-dev": [],
