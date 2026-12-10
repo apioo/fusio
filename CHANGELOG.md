@@ -14,6 +14,7 @@
 * Fixed various mcp schema issues
 * Improved webhook security check
 * Add cli snapshot command
+* Added action validation
 
 ### 7.2.1 (2025-10-21)
 
