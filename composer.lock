@@ -1903,16 +1903,16 @@
         },
         {
             "name": "fusio/engine",
-            "version": "v6.12.0",
+            "version": "v6.12.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-engine.git",
-                "reference": "9893a75f8c296b316379a14aa3c7e5eb61ac1e9d"
+                "reference": "d0f6094310cb0ab43183b7023600f51893d298d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-engine/zipball/9893a75f8c296b316379a14aa3c7e5eb61ac1e9d",
-                "reference": "9893a75f8c296b316379a14aa3c7e5eb61ac1e9d",
+                "url": "https://api.github.com/repos/apioo/fusio-engine/zipball/d0f6094310cb0ab43183b7023600f51893d298d5",
+                "reference": "d0f6094310cb0ab43183b7023600f51893d298d5",
                 "shasum": ""
             },
             "require": {
@@ -1955,7 +1955,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-engine/issues",
-                "source": "https://github.com/apioo/fusio-engine/tree/v6.12.0"
+                "source": "https://github.com/apioo/fusio-engine/tree/v6.12.1"
             },
             "funding": [
                 {
@@ -1971,20 +1971,20 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-10T20:44:19+00:00"
+            "time": "2026-12-10T22:21:36+00:00"
         },
         {
             "name": "fusio/impl",
-            "version": "v8.10.5",
+            "version": "v8.10.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-impl.git",
-                "reference": "fdecb5e7a8430e662975bb4ef737629fba450f5b"
+                "reference": "c123c76c4415d9ada8bbdeb781c30fd565daf076"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/fdecb5e7a8430e662975bb4ef737629fba450f5b",
-                "reference": "fdecb5e7a8430e662975bb4ef737629fba450f5b",
+                "url": "https://api.github.com/repos/apioo/fusio-impl/zipball/c123c76c4415d9ada8bbdeb781c30fd565daf076",
+                "reference": "c123c76c4415d9ada8bbdeb781c30fd565daf076",
                 "shasum": ""
             },
             "require": {
@@ -2051,7 +2051,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-impl/issues",
-                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.5"
+                "source": "https://github.com/apioo/fusio-impl/tree/v8.10.6"
             },
             "funding": [
                 {
@@ -2067,7 +2067,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-10T21:17:00+00:00"
+            "time": "2026-12-11T20:21:13+00:00"
         },
         {
             "name": "fusio/marketplace",
@@ -2112,16 +2112,16 @@
         },
         {
             "name": "fusio/model",
-            "version": "v5.1.2",
+            "version": "v5.1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apioo/fusio-model.git",
-                "reference": "8fc81501c80b5aba6c11640aa7775bdabbcac371"
+                "reference": "21c178c2602091cc4674567e1a061c6be6aae9ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apioo/fusio-model/zipball/8fc81501c80b5aba6c11640aa7775bdabbcac371",
-                "reference": "8fc81501c80b5aba6c11640aa7775bdabbcac371",
+                "url": "https://api.github.com/repos/apioo/fusio-model/zipball/21c178c2602091cc4674567e1a061c6be6aae9ef",
+                "reference": "21c178c2602091cc4674567e1a061c6be6aae9ef",
                 "shasum": ""
             },
             "require": {
@@ -2153,7 +2153,7 @@
             "homepage": "https://www.fusio-project.org",
             "support": {
                 "issues": "https://github.com/apioo/fusio-model/issues",
-                "source": "https://github.com/apioo/fusio-model/tree/v5.1.2"
+                "source": "https://github.com/apioo/fusio-model/tree/v5.1.4"
             },
             "funding": [
                 {
@@ -2169,7 +2169,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-05T18:32:35+00:00"
+            "time": "2026-12-11T20:10:28+00:00"
         },
         {
             "name": "fusio/sdk",
@@ -3460,29 +3460,29 @@
         },
         {
             "name": "oskarstark/enum-helper",
-            "version": "1.8.4",
+            "version": "1.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/OskarStark/enum-helper.git",
-                "reference": "14e185f1cc259d7cd3f61eea17f9b174a886a6da"
+                "reference": "96e2ad63bba5b398eb9fc8d849cfd85ddf2c3cfb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OskarStark/enum-helper/zipball/14e185f1cc259d7cd3f61eea17f9b174a886a6da",
-                "reference": "14e185f1cc259d7cd3f61eea17f9b174a886a6da",
+                "url": "https://api.github.com/repos/OskarStark/enum-helper/zipball/96e2ad63bba5b398eb9fc8d849cfd85ddf2c3cfb",
+                "reference": "96e2ad63bba5b398eb9fc8d849cfd85ddf2c3cfb",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.1"
+                "php": ">=8.2"
             },
             "conflict": {
                 "phpunit/phpunit": "<10"
             },
             "require-dev": {
-                "ergebnis/php-cs-fixer-config": "^6.58",
-                "phpstan/phpstan": "^2.1",
-                "phpunit/phpunit": "^10.5",
-                "rector/rector": "^2.3"
+                "ergebnis/php-cs-fixer-config": "^6.69",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^11.5 || ^12.5",
+                "rector/rector": "^2.9"
             },
             "type": "library",
             "autoload": {
@@ -3506,9 +3506,9 @@
             ],
             "support": {
                 "issues": "https://github.com/OskarStark/enum-helper/issues",
-                "source": "https://github.com/OskarStark/enum-helper/tree/1.8.4"
+                "source": "https://github.com/OskarStark/enum-helper/tree/1.9.0"
             },
-            "time": "2026-02-05T08:59:09+00:00"
+            "time": "2026-12-11T10:47:26+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
