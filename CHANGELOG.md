@@ -2,19 +2,21 @@
 ### 7.3.0
 
 * Improved marketplace action integration
+* Deprecate PHP-Sandbox actions
 * Added agent app
 * Removed agent panel from account panel
 * Added form app
-* Improved backend url design
-* Added log message panel
-* Increase captcha difficulty
-* Updated mcp/sdk and symfony/ai
-* Deprecate PHP-Sandbox actions
+* Agent tasks background execution
+* Added action validation endpoint
 * Improved agent introduction and schema
-* Fixed various mcp schema issues
-* Improved webhook security check
+* Removed temperature option
+* Added log message panel
+* Improved backend url design
+* Added single test execution endpoint
 * Add cli snapshot command
-* Added action validation
+* Increase captcha difficulty
+* Improved webhook security check
+* PHP 8.6 support
 
 ### 7.2.1 (2025-10-21)
 
