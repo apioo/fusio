@@ -1,4 +1,9 @@
 
+### 7.3.1
+
+* Fix endpoints ending in index.php #694
+* Fix security issue to handle category id for registered services
+
 ### 7.3.0
 
 * Improved marketplace action integration
