@@ -1,6 +1,7 @@
 
 ### 7.3.1
 
+* Improve oauth2 app redirect url validation
 * Fix endpoints ending in index.php #694
 * Fix security issue to handle category id for registered services
 
