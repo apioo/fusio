@@ -1,11 +1,12 @@
 
 ### 7.3.1
 
+* Add PARAM_ prefix to the CLI processor
 * Fix assign only scopes which are also assigned to the user
 * Fix user status handling
 * Improve oauth2 app redirect url validation
 * Fix endpoints ending in index.php #694
-* Fix security issue to handle category id for registered services
+* Fix handle category id for registered services
 
 ### 7.3.0
 
