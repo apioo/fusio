@@ -8,7 +8,7 @@
 * Fix endpoints ending in index.php #694
 * Fix handle category id for registered services
 
-### 7.3.0
+### 7.3.0 (2025-12-12)
 
 * Improved marketplace action integration
 * Deprecate PHP-Sandbox actions
