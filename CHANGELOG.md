@@ -8,7 +8,7 @@
 * Fix endpoints ending in index.php #694
 * Fix handle category id for registered services
 
-### 7.3.0 (2025-12-12)
+### 7.3.0 (2026-12-12)
 
 * Improved marketplace action integration
 * Deprecate PHP-Sandbox actions
@@ -27,7 +27,7 @@
 * Improved webhook security check
 * PHP 8.6 support
 
-### 7.2.1 (2025-10-21)
+### 7.2.1 (2026-10-21)
 
 * Add "search" query parameter to the SQL-Select-All action 
 * Internally reuse SQL and Filesystem actions
@@ -39,7 +39,7 @@
 * Fix OAuth2 redirect uri host check
 * Update our docker image to fix CVE-2026-109618 and CVE-2026-109619
 
-### 7.2.0 (2025-10-04)
+### 7.2.0 (2026-10-04)
 
 * Add missing API descriptions
 * Add kind property
@@ -51,13 +51,13 @@
 * Add option to edit existing schema or action through an agent
 * Add custom agent registry
 
-### 7.1.1 (2025-08-16)
+### 7.1.1 (2026-08-16)
 
 * Update mcp/sdk to fix PKSA-p9gd-j6gr-6f9t
 * Update symfony/ai package
 * Fix CLI agent deployment detect correct connection
 
-### 7.1.0 (2025-07-28)
+### 7.1.0 (2026-07-28)
 
 * Added consumer agent
 * Add option to mark agent as public
@@ -69,7 +69,7 @@
 * Freeze action config on specification tag
 * Consider Api-Version header and load fitting config on request
 
-### 7.0.0 (2025-05-23)
+### 7.0.0 (2026-05-23)
 
 * Added a new taxonomy system #666
 * Added action and schema commit log and freeze production config 
@@ -84,7 +84,7 @@
 * Add additional action response factory methods 
 * Add development specification panel
 
-### 6.3.0 (2025-02-01)
+### 6.3.0 (2026-02-01)
 
 * Add ai adapter and agent connection #657
 * Add agent designer which allows to build actions using an agent connection
@@ -93,7 +93,7 @@
 * Add response factory "proxy" method which returns a PSR response
 * Improve HTTP adapter proxy performance
 
-### 6.2.0 (2025-01-01)
+### 6.2.0 (2026-01-01)
 
 * Migrate backend app from Angular 18 to 20
 * Added backend code editor view and improved code completion
