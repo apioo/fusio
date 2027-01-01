@@ -1,5 +1,16 @@
 
-### 7.3.1
+### 7.3.2
+
+* Fix access tokens can create or refresh tokens and apps with more scopes than their own
+* Fix app secret is only visible if the access token holds all scopes of the app
+* Require all user scopes to change the account email or authorize an app through the consumer API
+* Fix SQL-Select-All search can access columns which are not configured
+* Fix backend users can assign a role with more scopes than their own
+* Add missing escaping on the OAuth2 authorization and token page
+* Improve app url validation to allow only http and https
+* Improve webhook endpoint check to block loopback, link-local and metadata addresses
+
+### 7.3.1 (2026-12-26)
 
 * Add PARAM_ prefix to the CLI processor
 * Fix assign only scopes which are also assigned to the user
